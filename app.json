@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "SocialApp",
+    "slug": "facebook",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "https://via.placeholder.com/512",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "https://via.placeholder.com/1242x2436",
+      "resizeMode": "contain",
+      "backgroundColor": "#1A1A2E"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.socialapp"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "https://via.placeholder.com/512",
+        "backgroundColor": "#1A1A2E"
+      },
+      "package": "com.yourcompany.socialapp"
+    },
+    "web": {
+      "favicon": "https://via.placeholder.com/64",
+      "bundler": "webpack",
+      "output": "static",
+      "build": {
+        "babel": {
+          "include": [
+            "@react-navigation/bottom-tabs",
+            "@react-navigation/native",
+            "react-native-vector-icons"
+          ]
+        }
+      }
+    },
+    "platforms": ["ios", "android", "web"],
+    "experiments": {
+      "tsconfigPaths": true
+    }
+  }
+}
